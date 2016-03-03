@@ -1,10 +1,9 @@
-The `dev` branch automatically creates release for the `next` dist-tag.
+The `master` branch automatically creates release for the `next` dist-tag.
 
-To move the `latest` dist-tag to the next version:
-- merge branch `dev` into `master`.
-- run `npm dist-tag add eslint-plugin-meteor@<version> latest`.
+The `latest` dist-tag has to be moved manually.
+Run `npm dist-tag add eslint-plugin-meteor@<version> latest`.
 
-This strategy means the `next` dist-tag will spit out updates with every relevant commit to `dev` resulting in many small releases. When a specific release is tested and accepted as good, the `latest` tag can be moved to it.
+This strategy means the `next` dist-tag will spit out updates with every relevant commit to `master` resulting in many small releases. When a specific release is tested and accepted as good, the `latest` tag can be moved to it manually.
 
 Having release candidates is not necesssary when using semantic releases:
 
